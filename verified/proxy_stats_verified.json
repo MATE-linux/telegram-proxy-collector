@@ -1,13 +1,13 @@
 {
-  "timestamp_utc": "2026-12-30T16:27:08.045958",
-  "total_raw": 413,
-  "total_verified": 364,
-  "ru_count": 37,
-  "eu_count": 327,
+  "timestamp_utc": "2026-12-30T21:54:16.130736",
+  "total_raw": 529,
+  "total_verified": 464,
+  "ru_count": 31,
+  "eu_count": 433,
   "telethon_used": false,
-  "best_ru_ping": 0.094,
-  "best_eu_ping": 0.055,
-  "execution_time": 12.7,
+  "best_ru_ping": 0.121,
+  "best_eu_ping": 0.02,
+  "execution_time": 12.6,
   "sources_count": 6,
   "workers": 100
 }
